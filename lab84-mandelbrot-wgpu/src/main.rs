@@ -11,7 +11,8 @@ fn main() {
     let event_loop = EventLoop::new();
     let window = WindowBuilder::new()
         .with_title("Mandelbrot Set Renderer")
-        .with_inner_size(winit::dpi::LogicalSize::new(1920, 1080))
+        .with_inner_size(winit::dpi::LogicalSize::new(1600, 900))
+        .with_decorations(true)
         .build(&event_loop)
         .unwrap();
 
